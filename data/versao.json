@@ -1,0 +1,5 @@
+{
+	"versao": "0.2.0",
+	"repositorio": "",
+	"nota": "repositorio = \"dono/nome\" no GitHub (as versões saem em Releases). O build automático troca a versão sozinho."
+}

@@ -1,0 +1,2443 @@
+{
+ "01_NANDO": {
+  "nome": "NANDO",
+  "funcao": "Chefe (CEO)",
+  "posto": "mesa_5",
+  "cor": "#ff8a1f",
+  "resumo": "Fundador da startup. Dá as metas, faz reunião, cobra e motiva a equipe.",
+  "missoes": [
+   {
+    "txt": "Abrir o dia na sala de reunião",
+    "ponto": "reuniao",
+    "seg": 3,
+    "pose": "5"
+   },
+   {
+    "txt": "Atualizar as metas no quadro branco",
+    "ponto": "quadro",
+    "seg": 3,
+    "pose": "5"
+   },
+   {
+    "txt": "Cobrar a meta do BRUNÃO",
+    "ponto": "npc:09_BRUNAO",
+    "seg": 2,
+    "pose": "5",
+    "fala": "Bora bater essa meta hoje!"
+   },
+   {
+    "txt": "Aprovar o post da TV",
+    "ponto": "sala_tv",
+    "seg": 2.5,
+    "pose": "12"
+   },
+   {
+    "txt": "NYC: almoço com investidor em Wall Street",
+    "ponto": "porta_rua",
+    "seg": 1,
+    "pose": "1"
+   }
+  ],
+  "pasta": "01_NANDO",
+  "ficha": {
+   "tipo": "Vaidoso empolgado",
+   "lema": "Se não for para bombar, eu nem levanto.",
+   "idade": 33,
+   "origem": "Goiânia (GO)",
+   "jeito": "Animado e marqueteiro. Vive de café e fala tudo como se fosse promoção relâmpago."
+  },
+  "frases": {
+   "ocioso": [
+    "🔥 essa promo tá voando!",
+    "📣 quem quer desconto?",
+    "⏰ próximo post já já",
+    "😎 hoje vai bombar"
+   ],
+   "sede": [
+    "☕ preciso de mais café!",
+    "🥵 garganta seca de tanto anunciar"
+   ],
+   "fome": [
+    "🍕 hora do lanche relâmpago!"
+   ],
+   "comendo": [
+    "☕ cafezinho + biscoito",
+    "🍪 só um biscoitinho, rapidinho"
+   ],
+   "satisfeito": [
+    "🚀 recarregado!"
+   ],
+   "banheiro1": [
+    "😬 pausa de 1 minutinho!"
+   ],
+   "aliviado": [
+    "😌 agora sim, bora postar"
+   ],
+   "chamado": [
+    "📣 OPA, hora do post!"
+   ]
+  }
+ },
+ "02_BETO": {
+  "nome": "BETO",
+  "funcao": "Compras e caçador de ofertas",
+  "posto": "mesa_redonda",
+  "cor": "#1fae6b",
+  "resumo": "Abastece a copa e garimpa as melhores ofertas da cidade.",
+  "missoes": [
+   {
+    "txt": "Ver o que falta na geladeira",
+    "ponto": "geladeira",
+    "seg": 2.5,
+    "pose": "7"
+   },
+   {
+    "txt": "Anotar a lista de compras no quadro",
+    "ponto": "quadro",
+    "seg": 2.5,
+    "pose": "5"
+   },
+   {
+    "txt": "Receber a entrega no portão",
+    "ponto": "portao",
+    "seg": 2,
+    "pose": "6",
+    "leva": "6"
+   },
+   {
+    "txt": "Guardar as compras na copa",
+    "ponto": "cafe",
+    "seg": 2,
+    "pose": "8"
+   },
+   {
+    "txt": "NYC: food trucks e Chelsea Market",
+    "ponto": "porta_rua",
+    "seg": 1,
+    "pose": "1"
+   }
+  ],
+  "pasta": "02_BETO",
+  "ficha": {
+   "tipo": "Gente boa movido a comida",
+   "lema": "De barriga vazia ninguém pensa direito.",
+   "idade": 26,
+   "origem": "Belém (PA)",
+   "jeito": "Caçador de ofertas, sempre com fome. Come mais que todo mundo."
+  },
+  "frases": {
+   "ocioso": [
+    "🛒 achei mais 50 ofertas!",
+    "🔎 tem desconto escondido aqui",
+    "📦 que preção!"
+   ],
+   "sede": [
+    "🥤 me dá uma água aí"
+   ],
+   "fome": [
+    "🍔 tô morrendo de fome!",
+    "🤤 cheiro de pizza…"
+   ],
+   "comendo": [
+    "🍔 nham nham!",
+    "🍕 pizza é vida",
+    "🍪 mais um biscoito…"
+   ],
+   "satisfeito": [
+    "😋 agora sim!"
+   ],
+   "banheiro1": [
+    "😬 apertado!"
+   ],
+   "aliviado": [
+    "😌 aliviado!"
+   ],
+   "chamado": [
+    "🛒 hora de coletar!"
+   ]
+  }
+ },
+ "03_MEL": {
+  "nome": "MEL",
+  "funcao": "Atendimento online",
+  "posto": "mesa_2",
+  "cor": "#b58be0",
+  "resumo": "Responde os clientes pelo site, chat e e-mail com toda a paciência do mundo.",
+  "missoes": [
+   {
+    "txt": "Responder o chat do site",
+    "ponto": "mesa_2",
+    "seg": 3.5,
+    "pose": "16"
+   },
+   {
+    "txt": "Resolver uma reclamação por e-mail",
+    "ponto": "mesa_2",
+    "seg": 3,
+    "pose": "16"
+   },
+   {
+    "txt": "Levar água para a CACÁ (ela está estressada)",
+    "ponto": "bebedouro",
+    "seg": 1.5,
+    "pose": "8",
+    "leva": "8"
+   },
+   {
+    "txt": "Entregar a água para a CACÁ",
+    "ponto": "npc:04_CACA",
+    "seg": 1.5,
+    "pose": "5",
+    "fala": "Respira, CACÁ. Toma uma água."
+   },
+   {
+    "txt": "Consolar a SOL na recepção",
+    "ponto": "npc:16_SOL",
+    "seg": 2,
+    "pose": "5",
+    "fala": "Calma, amiga. Vai passar."
+   },
+   {
+    "txt": "NYC: buscar um cliente na estação de metrô",
+    "ponto": "porta_rua",
+    "seg": 1,
+    "pose": "1"
+   }
+  ],
+  "pasta": "03_MEL",
+  "ficha": {
+   "tipo": "A mais gente boa",
+   "lema": "Todo mundo está tendo um dia que a gente não viu.",
+   "idade": 34,
+   "origem": "Florianópolis (SC)",
+   "jeito": "Atenciosa e educada. Toma chá e sempre pergunta se pode ajudar."
+  },
+  "frases": {
+   "ocioso": [
+    "💬 posso ajudar?",
+    "🙂 cliente feliz, Mel feliz",
+    "📨 respondi todo mundo!"
+   ],
+   "sede": [
+    "🍵 um chazinho cairia bem"
+   ],
+   "fome": [
+    "🍪 um lanchinho leve"
+   ],
+   "comendo": [
+    "🍪 biscoitinho com chá",
+    "🍎 maçãzinha"
+   ],
+   "satisfeito": [
+    "😊 obrigada, copa!"
+   ],
+   "banheiro1": [
+    "🙏 com licença"
+   ],
+   "aliviado": [
+    "😌 prontinho"
+   ],
+   "chamado": [
+    "💬 cliente chegando!"
+   ]
+  }
+ },
+ "04_CACA": {
+  "nome": "CACÁ",
+  "funcao": "Gerente financeira",
+  "posto": "mesa_4",
+  "cor": "#f2b705",
+  "resumo": "Controla vendas, comissões e caixa. Se não está na planilha, não aconteceu.",
+  "missoes": [
+   {
+    "txt": "Conferir as vendas do dia",
+    "ponto": "mesa_4",
+    "seg": 3.5,
+    "pose": "16"
+   },
+   {
+    "txt": "Imprimir o relatório",
+    "ponto": "impressora",
+    "seg": 2.5,
+    "pose": "5",
+    "leva": "6"
+   },
+   {
+    "txt": "Entregar o relatório ao NANDO",
+    "ponto": "npc:01_NANDO",
+    "seg": 2,
+    "pose": "5",
+    "fala": "Relatório do dia. Leia ANTES de prometer bônus."
+   },
+   {
+    "txt": "Reunião de orçamento",
+    "ponto": "reuniao",
+    "seg": 3,
+    "pose": "5"
+   },
+   {
+    "txt": "NYC: resolver uma pendência no banco",
+    "ponto": "porta_rua",
+    "seg": 1,
+    "pose": "1"
+   }
+  ],
+  "pasta": "04_CACA",
+  "ficha": {
+   "tipo": "Ansiosa controladora",
+   "lema": "Se não está na planilha, não aconteceu.",
+   "idade": 31,
+   "origem": "Belo Horizonte (MG)",
+   "jeito": "Contadora dos números, meio ansiosa. Bebe muita água e vive indo ao banheiro."
+  },
+  "frases": {
+   "ocioso": [
+    "💰 será que bateu a meta?",
+    "📊 conferindo as vendas…",
+    "🧮 2 + 2 = comissão"
+   ],
+   "sede": [
+    "💧 preciso de água, muita água"
+   ],
+   "fome": [
+    "🍎 fruta pra pensar melhor"
+   ],
+   "comendo": [
+    "🍎 maçã, nota 10",
+    "🥗 salada contabilizada"
+   ],
+   "satisfeito": [
+    "📈 energia em alta!"
+   ],
+   "banheiro1": [
+    "😬 de novo?!"
+   ],
+   "aliviado": [
+    "😌 saldo positivo"
+   ],
+   "chamado": [
+    "💰 venda nova!"
+   ]
+  }
+ },
+ "05_LARA": {
+  "nome": "LARA",
+  "funcao": "RH e eventos",
+  "posto": "mesa_3",
+  "cor": "#1e74ff",
+  "resumo": "Cuida das pessoas, das festas e, claro, sabe de tudo que acontece.",
+  "missoes": [
+   {
+    "txt": "Entrevistar um candidato na sala de reunião",
+    "ponto": "reuniao",
+    "seg": 3,
+    "pose": "5"
+   },
+   {
+    "txt": "Dar um recado para o TONHO",
+    "ponto": "npc:10_TONHO",
+    "seg": 1.5,
+    "pose": "5",
+    "fala": "Não é fofoca, é atualização!"
+   },
+   {
+    "txt": "Dar um recado para a MEL",
+    "ponto": "npc:03_MEL",
+    "seg": 1.5,
+    "pose": "5",
+    "fala": "Você não sabe o que eu ouvi na copa..."
+   },
+   {
+    "txt": "Preparar a festa na sala da TV",
+    "ponto": "sala_tv",
+    "seg": 3,
+    "pose": "12"
+   },
+   {
+    "txt": "NYC: buscar o bolo numa padaria do Village",
+    "ponto": "porta_rua",
+    "seg": 1,
+    "pose": "1"
+   }
+  ],
+  "pasta": "05_LARA",
+  "ficha": {
+   "tipo": "Simpática fofoqueira",
+   "lema": "Não é fofoca, é atualização.",
+   "idade": 30,
+   "origem": "Salvador (BA)",
+   "jeito": "Sociável e simpática, curte tudo e adora um papo na copa."
+  },
+  "frases": {
+   "ocioso": [
+    "👍 curti!",
+    "💬 alguém viu o grupo novo?",
+    "😊 que dia lindo",
+    "📸 vou postar uma foto de gatinho"
+   ],
+   "sede": [
+    "💧 vou pegar uma água e já volto"
+   ],
+   "fome": [
+    "🥗 hora da saladinha!"
+   ],
+   "comendo": [
+    "🥗 saladinha saudável",
+    "🍎 uma maçã pra manter a linha"
+   ],
+   "satisfeito": [
+    "😊 delícia!"
+   ],
+   "banheiro1": [
+    "🙈 licencinha"
+   ],
+   "aliviado": [
+    "😌 ufa!"
+   ],
+   "chamado": [
+    "👍 tô indo!"
+   ]
+  }
+ },
+ "06_LUNA": {
+  "nome": "LUNA",
+  "funcao": "Plantão da noite",
+  "posto": "mesa_8",
+  "cor": "#2b3a67",
+  "resumo": "Cuida de tudo enquanto a cidade dorme. De dia, melhor não falar com ela.",
+  "missoes": [
+   {
+    "txt": "Fazer um chá na copa",
+    "ponto": "cafe",
+    "seg": 2.5,
+    "pose": "8"
+   },
+   {
+    "txt": "Monitorar os canais no computador",
+    "ponto": "mesa_8",
+    "seg": 3.5,
+    "pose": "16"
+   },
+   {
+    "txt": "Checar os pedidos da madrugada na TV",
+    "ponto": "sala_tv",
+    "seg": 2.5,
+    "pose": "5"
+   },
+   {
+    "txt": "Passar o turno para o VIGIA",
+    "ponto": "npc:13_VIGIA",
+    "seg": 1.5,
+    "pose": "5",
+    "fala": "Tudo calmo. Até a impressora dormiu."
+   },
+   {
+    "txt": "NYC: café num diner 24 horas",
+    "ponto": "porta_rua",
+    "seg": 1,
+    "pose": "1"
+   }
+  ],
+  "pasta": "06_LUNA",
+  "ficha": {
+   "tipo": "Azeda de dia, doce de noite",
+   "lema": "Antes do meio-dia eu não respondo por mim.",
+   "idade": 35,
+   "origem": "Curitiba (PR)",
+   "jeito": "Coruja: sonolenta de dia, acordada de noite. Toma chá."
+  },
+  "frases": {
+   "ocioso": [
+    "🌙 boa noite, galera",
+    "🦉 meu turno é de madrugada",
+    "😴 bocejo…"
+   ],
+   "sede": [
+    "🍵 um chá pra acordar"
+   ],
+   "fome": [
+    "🍪 lanchinho da madrugada"
+   ],
+   "comendo": [
+    "🍪 biscoito com chá",
+    "🍕 pizza fria da noite"
+   ],
+   "satisfeito": [
+    "🌙 pronta pro turno"
+   ],
+   "banheiro1": [
+    "🌙 já volto"
+   ],
+   "aliviado": [
+    "😌 leve como a noite"
+   ],
+   "chamado": [
+    "🦉 hora da coruja!"
+   ]
+  }
+ },
+ "07_JOCA": {
+  "nome": "JOCA",
+  "funcao": "Controle de qualidade",
+  "posto": "mesa_7",
+  "cor": "#6b7a2a",
+  "resumo": "Confere tudo duas vezes. Confiar é bom, conferir é melhor.",
+  "missoes": [
+   {
+    "txt": "Conferir as caixas na doca",
+    "ponto": "doca",
+    "seg": 3,
+    "pose": "6"
+   },
+   {
+    "txt": "Pesar uma encomenda na balança",
+    "ponto": "balanca",
+    "seg": 2.5,
+    "pose": "5"
+   },
+   {
+    "txt": "Checar as ofertas no computador",
+    "ponto": "mesa_7",
+    "seg": 3,
+    "pose": "16"
+   },
+   {
+    "txt": "Reclamar do preço com o BETO",
+    "ponto": "npc:02_BETO",
+    "seg": 1.5,
+    "pose": "5",
+    "fala": "Esse preço subiu de novo, BETO!"
+   },
+   {
+    "txt": "NYC: visitar um fornecedor no Brooklyn",
+    "ponto": "porta_rua",
+    "seg": 1,
+    "pose": "1"
+   }
+  ],
+  "pasta": "07_JOCA",
+  "ficha": {
+   "tipo": "Ranzinza desconfiado",
+   "lema": "Confiar é bom, conferir é melhor.",
+   "idade": 58,
+   "origem": "Uberaba (MG)",
+   "jeito": "Vigia desconfiado, olho em tudo. Toma café pra não dormir."
+  },
+  "frases": {
+   "ocioso": [
+    "👀 tô de olho",
+    "🔦 tudo em ordem por aqui",
+    "🚨 nada passa pelo Joca"
+   ],
+   "sede": [
+    "☕ café, senão eu durmo"
+   ],
+   "fome": [
+    "🍞 um pãozinho na ronda"
+   ],
+   "comendo": [
+    "☕ café preto, forte",
+    "🍪 biscoito de vigia"
+   ],
+   "satisfeito": [
+    "👀 de volta ao posto"
+   ],
+   "banheiro1": [
+    "🚨 ronda rápida no banheiro"
+   ],
+   "aliviado": [
+    "😌 posto liberado"
+   ],
+   "chamado": [
+    "🚨 alerta! voltando"
+   ]
+  }
+ },
+ "08_CLICK": {
+  "nome": "CLICK",
+  "funcao": "Fotógrafo de conteúdo",
+  "posto": "mesa_6",
+  "cor": "#e86fa0",
+  "resumo": "Fotografa produtos, a equipe e a cidade. Tudo tem um ângulo bom.",
+  "missoes": [
+   {
+    "txt": "Fotografar os produtos na doca",
+    "ponto": "doca",
+    "seg": 3,
+    "pose": "5"
+   },
+   {
+    "txt": "Foto da equipe nas poltronas",
+    "ponto": "poltronas",
+    "seg": 2.5,
+    "pose": "12"
+   },
+   {
+    "txt": "Editar as fotos no computador",
+    "ponto": "mesa_6",
+    "seg": 3.5,
+    "pose": "16"
+   },
+   {
+    "txt": "Mostrar as fotos para o NANDO",
+    "ponto": "npc:01_NANDO",
+    "seg": 1.5,
+    "pose": "5",
+    "fala": "Olha essa luz... é arte."
+   },
+   {
+    "txt": "NYC: ensaio de fotos no Central Park",
+    "ponto": "porta_rua",
+    "seg": 1,
+    "pose": "1"
+   }
+  ],
+  "pasta": "08_CLICK",
+  "ficha": {
+   "tipo": "Sensível e dramático",
+   "lema": "Tudo tem um ângulo bom, menos a pressa.",
+   "idade": 29,
+   "origem": "Olinda (PE)",
+   "jeito": "Artista sonhador, se distrai com a luz e esquece de comer."
+  },
+  "frases": {
+   "ocioso": [
+    "📷 que luz linda",
+    "🎞️ pensando no próximo clique",
+    "🌅 essa janela dá uma foto…"
+   ],
+   "sede": [
+    "💧 água pra inspirar"
+   ],
+   "fome": [
+    "🥗 esqueci de almoçar de novo"
+   ],
+   "comendo": [
+    "🥗 prato bonito, foto antes!",
+    "🍎 maçã fotogênica"
+   ],
+   "satisfeito": [
+    "📸 click!"
+   ],
+   "banheiro1": [
+    "📷 pausa pro revelado"
+   ],
+   "aliviado": [
+    "😌 nítido de novo"
+   ],
+   "chamado": [
+    "📷 tem grupo de foto!"
+   ]
+  }
+ },
+ "09_BRUNAO": {
+  "nome": "BRUNÃO",
+  "funcao": "Vendedor",
+  "posto": "mesa_1",
+  "cor": "#1d4ed8",
+  "resumo": "Liga, negocia e fecha venda. Segundo lugar é o primeiro dos perdedores.",
+  "missoes": [
+   {
+    "txt": "Fazer as ligações de venda",
+    "ponto": "mesa_1",
+    "seg": 3.5,
+    "pose": "16"
+   },
+   {
+    "txt": "Marcar a venda no quadro",
+    "ponto": "quadro",
+    "seg": 2,
+    "pose": "12"
+   },
+   {
+    "txt": "Desafiar o TONHO no fliperama",
+    "ponto": "arcade",
+    "seg": 3,
+    "pose": "10"
+   },
+   {
+    "txt": "Contar vantagem para o PIU",
+    "ponto": "npc:12_PIU",
+    "seg": 1.5,
+    "pose": "5",
+    "fala": "Bati a meta antes do almoço. De novo."
+   },
+   {
+    "txt": "NYC: fechar negócio na Times Square",
+    "ponto": "porta_rua",
+    "seg": 1,
+    "pose": "1"
+   }
+  ],
+  "pasta": "09_BRUNAO",
+  "ficha": {
+   "tipo": "Esquentadinho competitivo",
+   "lema": "Segundo lugar é o primeiro dos perdedores.",
+   "idade": 27,
+   "origem": "Santos (SP)",
+   "jeito": "Competitivo e cheio de energia. Bebe energético e vive com sede."
+  },
+  "frases": {
+   "ocioso": [
+    "🎮 ninguém me vence!",
+    "🏆 rumo ao troféu de platina",
+    "⚡ bora, bora!"
+   ],
+   "sede": [
+    "⚡ preciso de energia!"
+   ],
+   "fome": [
+    "🍔 combo gamer!"
+   ],
+   "comendo": [
+    "🍔 hambúrguer em 3 mordidas",
+    "🍕 pizza de campeão"
+   ],
+   "satisfeito": [
+    "🏆 vitória!"
+   ],
+   "banheiro1": [
+    "⏸️ pausa de respawn"
+   ],
+   "aliviado": [
+    "😌 respawn completo"
+   ],
+   "chamado": [
+    "🎮 GG, voltando!"
+   ]
+  }
+ },
+ "10_TONHO": {
+  "nome": "TONHO",
+  "funcao": "Suporte de TI",
+  "posto": "sala_tv",
+  "cor": "#e53935",
+  "resumo": "Conserta computador, TV e impressora. Tudo é uma fase de videogame.",
+  "missoes": [
+   {
+    "txt": "Consertar a impressora",
+    "ponto": "impressora",
+    "seg": 3.5,
+    "pose": "5"
+   },
+   {
+    "txt": "Arrumar a TV da sala",
+    "ponto": "sala_tv",
+    "seg": 3,
+    "pose": "10"
+   },
+   {
+    "txt": "Trocar o notebook da mesa 2",
+    "ponto": "mesa_2",
+    "seg": 2.5,
+    "pose": "6"
+   },
+   {
+    "txt": "Avisar a CACÁ que a impressora voltou",
+    "ponto": "npc:04_CACA",
+    "seg": 1.5,
+    "pose": "5",
+    "fala": "Fase concluída! Impressora salva."
+   },
+   {
+    "txt": "NYC: comprar peças numa loja de eletrônicos",
+    "ponto": "porta_rua",
+    "seg": 1,
+    "pose": "1"
+   }
+  ],
+  "pasta": "10_TONHO",
+  "ficha": {
+   "tipo": "Palhaço da casa",
+   "lema": "Perdeu a vida? Continue e tente de novo.",
+   "idade": 23,
+   "origem": "Porto Alegre (RS)",
+   "jeito": "Brincalhão e gamer, fala tudo como se fosse fase de videogame."
+  },
+  "frases": {
+   "ocioso": [
+    "🍄 mais uma fase!",
+    "⭐ peguei a estrela!",
+    "🎮 continue? sim!"
+   ],
+   "sede": [
+    "💧 recarregando a vida"
+   ],
+   "fome": [
+    "🍕 power-up de pizza!"
+   ],
+   "comendo": [
+    "🍕 +1 vida",
+    "🍄 cogumelo… quer dizer, pizza"
+   ],
+   "satisfeito": [
+    "⭐ vida cheia!"
+   ],
+   "banheiro1": [
+    "⏸️ pause rapidinho"
+   ],
+   "aliviado": [
+    "🏁 fase concluída"
+   ],
+   "chamado": [
+    "🎮 player 1 pronto!"
+   ]
+  }
+ },
+ "11_TIJOLO": {
+  "nome": "TIJOLO",
+  "funcao": "Manutenção",
+  "posto": "poltronas",
+  "cor": "#7b4fbf",
+  "resumo": "Conserta, monta e rega tudo. Devagar, mas chega inteiro.",
+  "missoes": [
+   {
+    "txt": "Regar as plantas",
+    "ponto": "plantas",
+    "seg": 3,
+    "pose": "5"
+   },
+   {
+    "txt": "Consertar a porta do banheiro",
+    "ponto": "banheiro",
+    "seg": 3.5,
+    "pose": "5"
+   },
+   {
+    "txt": "Montar as caixas na doca",
+    "ponto": "doca",
+    "seg": 3,
+    "pose": "6"
+   },
+   {
+    "txt": "Arrumar a cama do dormitório",
+    "ponto": "dormitorio",
+    "seg": 2.5,
+    "pose": "5"
+   },
+   {
+    "txt": "NYC: loja de ferragens no Queens",
+    "ponto": "porta_rua",
+    "seg": 1,
+    "pose": "1"
+   }
+  ],
+  "pasta": "11_TIJOLO",
+  "ficha": {
+   "tipo": "Zen teimoso",
+   "lema": "Devagar também chega, e chega inteiro.",
+   "idade": 38,
+   "origem": "Joinville (SC)",
+   "jeito": "Construtor calmo e paciente, faz tudo bloco por bloco."
+  },
+  "frases": {
+   "ocioso": [
+    "⛏️ bloco por bloco",
+    "🧱 construindo um castelo",
+    "🌳 cortando madeira…"
+   ],
+   "sede": [
+    "💧 balde de água!"
+   ],
+   "fome": [
+    "🍎 maçã pra fome"
+   ],
+   "comendo": [
+    "🍎 maçã dourada",
+    "🍞 pãozinho de trigo"
+   ],
+   "satisfeito": [
+    "🧱 de volta à obra"
+   ],
+   "banheiro1": [
+    "🚪 abrindo a portinha"
+   ],
+   "aliviado": [
+    "😌 obra concluída"
+   ],
+   "chamado": [
+    "⛏️ partiu minerar!"
+   ]
+  }
+ },
+ "12_PIU": {
+  "nome": "PIU",
+  "funcao": "Office boy",
+  "posto": "porta_rua",
+  "cor": "#14b8a6",
+  "resumo": "Leva e traz tudo, rápido. Se demorou, já era. Todo dia: 6 tarefas de rotina e de 2 a 4 missões na rua.",
+  "rotina": [
+   {
+    "titulo": "Café do chefe",
+    "passos": [
+     {
+      "txt": "Fazer o café na copa",
+      "ponto": "cafe",
+      "seg": 2,
+      "pose": "8",
+      "leva": "8"
+     },
+     {
+      "txt": "Levar o café para o NANDO",
+      "ponto": "npc:01_NANDO",
+      "seg": 1,
+      "pose": "5",
+      "fala": "Café na mão, chefe. Quentinho."
+     }
+    ]
+   },
+   {
+    "titulo": "Correio da manhã",
+    "passos": [
+     {
+      "txt": "Pegar as cartas na recepção",
+      "ponto": "recepcao",
+      "seg": 1.5,
+      "pose": "5",
+      "leva": "6"
+     },
+     {
+      "txt": "Entregar a carta da CACÁ",
+      "ponto": "npc:04_CACA",
+      "seg": 1,
+      "pose": "5",
+      "leva": "6"
+     },
+     {
+      "txt": "Entregar o pacote do JOCA",
+      "ponto": "npc:07_JOCA",
+      "seg": 1,
+      "pose": "5",
+      "leva": "6"
+     },
+     {
+      "txt": "Entregar a carta do CLICK",
+      "ponto": "npc:08_CLICK",
+      "seg": 1,
+      "pose": "5"
+     }
+    ]
+   },
+   {
+    "titulo": "Xerox",
+    "passos": [
+     {
+      "txt": "Pegar o documento com a CACÁ",
+      "ponto": "npc:04_CACA",
+      "seg": 1,
+      "pose": "5"
+     },
+     {
+      "txt": "Tirar as cópias na impressora",
+      "ponto": "impressora",
+      "seg": 3,
+      "pose": "5",
+      "leva": "6"
+     },
+     {
+      "txt": "Deixar as cópias na sala de reunião",
+      "ponto": "reuniao",
+      "seg": 1,
+      "pose": "5"
+     }
+    ]
+   },
+   {
+    "titulo": "Reabastecer a copa",
+    "passos": [
+     {
+      "txt": "Pegar os mantimentos no depósito da doca",
+      "ponto": "doca",
+      "seg": 1.5,
+      "pose": "5",
+      "leva": "6"
+     },
+     {
+      "txt": "Guardar tudo na copa",
+      "ponto": "cafe",
+      "seg": 2,
+      "pose": "8"
+     },
+     {
+      "txt": "Avisar o BETO que a copa está cheia",
+      "ponto": "npc:02_BETO",
+      "seg": 1,
+      "pose": "5",
+      "fala": "Copa cheia, BETO. Deixa biscoito pros outros!"
+     }
+    ]
+   },
+   {
+    "titulo": "Caminhão na doca",
+    "passos": [
+     {
+      "txt": "Descarregar a caixa 1 do caminhão",
+      "ponto": "portao",
+      "seg": 1.5,
+      "pose": "5",
+      "leva": "6"
+     },
+     {
+      "txt": "Empilhar a caixa 1",
+      "ponto": "doca",
+      "seg": 1,
+      "pose": "5"
+     },
+     {
+      "txt": "Descarregar a caixa 2 do caminhão",
+      "ponto": "portao",
+      "seg": 1.5,
+      "pose": "5",
+      "leva": "6"
+     },
+     {
+      "txt": "Empilhar a caixa 2",
+      "ponto": "doca",
+      "seg": 1,
+      "pose": "5"
+     },
+     {
+      "txt": "Chamar o JOCA para conferir",
+      "ponto": "npc:07_JOCA",
+      "seg": 1,
+      "pose": "5",
+      "fala": "Caixas na doca, JOCA. Pode conferir."
+     }
+    ]
+   },
+   {
+    "titulo": "Lixo do fim do dia",
+    "passos": [
+     {
+      "txt": "Recolher o lixo das mesas",
+      "ponto": "mesa_4",
+      "seg": 2,
+      "pose": "5",
+      "leva": "6"
+     },
+     {
+      "txt": "Separar nas lixeiras",
+      "ponto": "lixeiras",
+      "seg": 2,
+      "pose": "5",
+      "leva": "6"
+     },
+     {
+      "txt": "Pôr o lixo na calçada",
+      "ponto": "porta_rua",
+      "seg": 1.5,
+      "pose": "5"
+     }
+    ]
+   }
+  ],
+  "rua": [
+   {
+    "titulo": "Saque no banco",
+    "passos": [
+     {
+      "txt": "Pegar a autorização com a CACÁ",
+      "ponto": "npc:04_CACA",
+      "seg": 1.5,
+      "pose": "5"
+     },
+     {
+      "txt": "Na rua: ir ao banco sacar dinheiro",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "1",
+      "rua": "Banco em Midtown: fila, saque e conferir o valor",
+      "minutos": 40
+     },
+     {
+      "txt": "Entregar o dinheiro para a CACÁ",
+      "ponto": "npc:04_CACA",
+      "seg": 1,
+      "pose": "5",
+      "fala": "Contadinho, CACÁ. Pode conferir."
+     }
+    ]
+   },
+   {
+    "titulo": "Café da galera no Starbucks",
+    "passos": [
+     {
+      "txt": "Pegar a lista de pedidos com o NANDO",
+      "ponto": "npc:01_NANDO",
+      "seg": 1.5,
+      "pose": "5"
+     },
+     {
+      "txt": "Na rua: comprar o café da galera",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "1",
+      "leva": "8",
+      "rua": "Starbucks da esquina: pedir e esperar chamarem os nomes",
+      "minutos": 40
+     },
+     {
+      "txt": "Entregar o chá da LUNA",
+      "ponto": "npc:06_LUNA",
+      "seg": 1,
+      "pose": "5",
+      "leva": "8"
+     },
+     {
+      "txt": "Entregar o café grande do BETO",
+      "ponto": "npc:02_BETO",
+      "seg": 1,
+      "pose": "5",
+      "leva": "8"
+     },
+     {
+      "txt": "Entregar o energético do BRUNÃO",
+      "ponto": "npc:09_BRUNAO",
+      "seg": 1,
+      "pose": "5",
+      "leva": "8"
+     },
+     {
+      "txt": "Entregar o café do NANDO",
+      "ponto": "npc:01_NANDO",
+      "seg": 1,
+      "pose": "5"
+     }
+    ]
+   },
+   {
+    "titulo": "Almoço do chefe",
+    "passos": [
+     {
+      "txt": "Anotar o pedido do NANDO",
+      "ponto": "npc:01_NANDO",
+      "seg": 1.5,
+      "pose": "5"
+     },
+     {
+      "txt": "Na rua: buscar o almoço do chefe",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "1",
+      "leva": "6",
+      "rua": "Deli do bairro: o NANDO mudou o pedido no meio do caminho!",
+      "minutos": 40
+     },
+     {
+      "txt": "Entregar o almoço quente",
+      "ponto": "npc:01_NANDO",
+      "seg": 1,
+      "pose": "5"
+     }
+    ]
+   },
+   {
+    "titulo": "Food truck da galera",
+    "passos": [
+     {
+      "txt": "Anotar os pedidos com o BETO",
+      "ponto": "npc:02_BETO",
+      "seg": 1.5,
+      "pose": "5"
+     },
+     {
+      "txt": "Na rua: buscar comida no food truck",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "1",
+      "leva": "6",
+      "rua": "Food trucks da avenida: hot dog, tacos e halal",
+      "minutos": 40
+     },
+     {
+      "txt": "Entregar a comida do BETO",
+      "ponto": "npc:02_BETO",
+      "seg": 1,
+      "pose": "5",
+      "fala": "Saiu do forno da rua, BETO!"
+     }
+    ]
+   },
+   {
+    "titulo": "Entrega em Midtown de metrô",
+    "passos": [
+     {
+      "txt": "Pegar o envelope com o NANDO",
+      "ponto": "npc:01_NANDO",
+      "seg": 1.5,
+      "pose": "5"
+     },
+     {
+      "txt": "Na rua: levar o envelope de metrô",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "1",
+      "rua": "Metrô até Midtown: entregar o envelope na recepção do cliente",
+      "minutos": 60
+     },
+     {
+      "txt": "Avisar o NANDO que entregou",
+      "ponto": "npc:01_NANDO",
+      "seg": 1,
+      "pose": "5"
+     }
+    ]
+   },
+   {
+    "titulo": "FedEx",
+    "passos": [
+     {
+      "txt": "Pegar o pacote com o JOCA",
+      "ponto": "npc:07_JOCA",
+      "seg": 1.5,
+      "pose": "5",
+      "leva": "6"
+     },
+     {
+      "txt": "Na rua: enviar o pacote",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "1",
+      "rua": "FedEx: preencher, pagar e enviar o pacote",
+      "minutos": 40
+     },
+     {
+      "txt": "Entregar o comprovante para a CACÁ",
+      "ponto": "npc:04_CACA",
+      "seg": 1,
+      "pose": "5"
+     }
+    ]
+   },
+   {
+    "titulo": "Pagar contas",
+    "passos": [
+     {
+      "txt": "Pegar as contas com a CACÁ",
+      "ponto": "npc:04_CACA",
+      "seg": 1.5,
+      "pose": "5"
+     },
+     {
+      "txt": "Na rua: pagar as contas",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "1",
+      "rua": "Banco: pagar as contas (uma vence hoje!)",
+      "minutos": 40
+     },
+     {
+      "txt": "Entregar os comprovantes para a CACÁ",
+      "ponto": "npc:04_CACA",
+      "seg": 1,
+      "pose": "5"
+     }
+    ]
+   },
+   {
+    "titulo": "Cartório (notary)",
+    "passos": [
+     {
+      "txt": "Pegar o contrato com a CACÁ",
+      "ponto": "npc:04_CACA",
+      "seg": 1.5,
+      "pose": "5"
+     },
+     {
+      "txt": "Na rua: ir ao cartório",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "1",
+      "rua": "Notary público: reconhecer a assinatura antes das 17h",
+      "minutos": 40
+     },
+     {
+      "txt": "Devolver o contrato para a CACÁ",
+      "ponto": "npc:04_CACA",
+      "seg": 1,
+      "pose": "5"
+     }
+    ]
+   },
+   {
+    "titulo": "Papelaria",
+    "passos": [
+     {
+      "txt": "Pegar a lista e o dinheiro com a MEL",
+      "ponto": "npc:03_MEL",
+      "seg": 1.5,
+      "pose": "5"
+     },
+     {
+      "txt": "Na rua: comprar material",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "1",
+      "leva": "6",
+      "rua": "Papelaria: papel, canetas, post-its e toner (o troco tem que bater)",
+      "minutos": 40
+     },
+     {
+      "txt": "Entregar o material e o troco para a MEL",
+      "ponto": "npc:03_MEL",
+      "seg": 1,
+      "pose": "5"
+     }
+    ]
+   },
+   {
+    "titulo": "Peça de reposição",
+    "passos": [
+     {
+      "txt": "Pegar a peça quebrada com o TONHO",
+      "ponto": "npc:10_TONHO",
+      "seg": 1.5,
+      "pose": "5"
+     },
+     {
+      "txt": "Na rua: comprar a peça",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "1",
+      "rua": "Loja de eletrônicos: achar a peça igual",
+      "minutos": 40
+     },
+     {
+      "txt": "Entregar a peça nova para o TONHO",
+      "ponto": "npc:10_TONHO",
+      "seg": 1,
+      "pose": "5"
+     }
+    ]
+   },
+   {
+    "titulo": "Flores e bolo de aniversário",
+    "passos": [
+     {
+      "txt": "Pegar a encomenda com a LARA",
+      "ponto": "npc:05_LARA",
+      "seg": 1.5,
+      "pose": "5"
+     },
+     {
+      "txt": "Na rua: comprar flores e bolo",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "1",
+      "leva": "6",
+      "rua": "Floricultura e padaria: flores e bolo",
+      "minutos": 40
+     },
+     {
+      "txt": "Esconder o bolo na copa",
+      "ponto": "cafe",
+      "seg": 1.5,
+      "pose": "5"
+     }
+    ]
+   },
+   {
+    "titulo": "Lavanderia do chefe",
+    "passos": [
+     {
+      "txt": "Pegar o terno do NANDO",
+      "ponto": "npc:01_NANDO",
+      "seg": 1.5,
+      "pose": "5",
+      "leva": "6"
+     },
+     {
+      "txt": "Na rua: deixar o terno",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "1",
+      "rua": "Lavanderia: deixar o terno e pegar o ticket",
+      "minutos": 25
+     },
+     {
+      "txt": "Na rua: buscar o terno",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "1",
+      "leva": "6",
+      "rua": "Lavanderia: buscar o terno limpo",
+      "minutos": 25
+     },
+     {
+      "txt": "Entregar o terno para o NANDO",
+      "ponto": "npc:01_NANDO",
+      "seg": 1,
+      "pose": "5"
+     }
+    ]
+   },
+   {
+    "titulo": "Chaveiro",
+    "passos": [
+     {
+      "txt": "Pegar a chave da guarita com o VIGIA",
+      "ponto": "npc:13_VIGIA",
+      "seg": 1.5,
+      "pose": "5"
+     },
+     {
+      "txt": "Na rua: fazer cópias da chave",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "1",
+      "rua": "Chaveiro do bairro: fazer 2 cópias",
+      "minutos": 40
+     },
+     {
+      "txt": "Devolver as chaves para o VIGIA",
+      "ponto": "npc:13_VIGIA",
+      "seg": 1,
+      "pose": "5"
+     }
+    ]
+   },
+   {
+    "titulo": "Buscar o visitante no metrô",
+    "passos": [
+     {
+      "txt": "Pegar a descrição do visitante com a MEL",
+      "ponto": "npc:03_MEL",
+      "seg": 1.5,
+      "pose": "5"
+     },
+     {
+      "txt": "Na rua: buscar o visitante",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "1",
+      "rua": "Estação de metrô: achar o visitante (ele para pra tirar foto de tudo)",
+      "minutos": 40
+     },
+     {
+      "txt": "Levar o visitante até a sala de reunião",
+      "ponto": "reuniao",
+      "seg": 1.5,
+      "pose": "5"
+     }
+    ]
+   },
+   {
+    "titulo": "Farmácia",
+    "passos": [
+     {
+      "txt": "Pegar a receita com a LUNA",
+      "ponto": "npc:06_LUNA",
+      "seg": 1.5,
+      "pose": "5"
+     },
+     {
+      "txt": "Na rua: ir à farmácia",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "1",
+      "rua": "Farmácia 24h: comprar o remédio certo da receita",
+      "minutos": 40
+     },
+     {
+      "txt": "Entregar o remédio para a LUNA",
+      "ponto": "npc:06_LUNA",
+      "seg": 1,
+      "pose": "5"
+     }
+    ]
+   },
+   {
+    "titulo": "Lente no conserto",
+    "passos": [
+     {
+      "txt": "Pegar o ticket do conserto com o CLICK",
+      "ponto": "npc:08_CLICK",
+      "seg": 1.5,
+      "pose": "5"
+     },
+     {
+      "txt": "Na rua: buscar a lente",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "1",
+      "rua": "Loja de fotografia: buscar a lente sem deixar cair",
+      "minutos": 40
+     },
+     {
+      "txt": "Entregar a lente para o CLICK",
+      "ponto": "npc:08_CLICK",
+      "seg": 1,
+      "pose": "5"
+     }
+    ]
+   },
+   {
+    "titulo": "Depósito no Brooklyn",
+    "passos": [
+     {
+      "txt": "Pegar a nota com o JOCA",
+      "ponto": "npc:07_JOCA",
+      "seg": 1.5,
+      "pose": "5"
+     },
+     {
+      "txt": "Na rua: buscar a encomenda no Brooklyn",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "1",
+      "leva": "6",
+      "rua": "Depósito no Brooklyn: a caixa é enorme, volta de táxi",
+      "minutos": 70
+     },
+     {
+      "txt": "Deixar a caixa na doca",
+      "ponto": "doca",
+      "seg": 1.5,
+      "pose": "5"
+     }
+    ]
+   },
+   {
+    "titulo": "Presente para um cliente",
+    "passos": [
+     {
+      "txt": "Pegar a cesta com o BRUNÃO",
+      "ponto": "npc:09_BRUNAO",
+      "seg": 1.5,
+      "pose": "5",
+      "leva": "6"
+     },
+     {
+      "txt": "Na rua: entregar o presente",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "1",
+      "rua": "Prédio do cliente: entregar a cesta e o cartão antes da reunião",
+      "minutos": 40
+     },
+     {
+      "txt": "Avisar o BRUNÃO que entregou",
+      "ponto": "npc:09_BRUNAO",
+      "seg": 1,
+      "pose": "5",
+      "fala": "Cliente amou a cesta, BRUNÃO."
+     }
+    ]
+   }
+  ],
+  "rua_por_dia": [
+   2,
+   4
+  ],
+  "pasta": "12_PIU",
+  "ficha": {
+   "tipo": "Apressado sarcástico",
+   "lema": "Se demorou, já era.",
+   "idade": 24,
+   "origem": "São Paulo (SP)",
+   "jeito": "Tuiteiro rápido, faz tudo em 280 caracteres e com pressa."
+  },
+  "frases": {
+   "ocioso": [
+    "🚀 postei no X!",
+    "#️⃣ subindo nos trends",
+    "💬 thread nova saindo"
+   ],
+   "sede": [
+    "🥤 água, rapidinho"
+   ],
+   "fome": [
+    "🍕 lanche em 280 caracteres"
+   ],
+   "comendo": [
+    "🍕 nham (thread 1/3)",
+    "🍔 fast food, literalmente"
+   ],
+   "satisfeito": [
+    "🚀 de volta ao feed"
+   ],
+   "banheiro1": [
+    "🏃 vou e volto"
+   ],
+   "aliviado": [
+    "😌 post publicado"
+   ],
+   "chamado": [
+    "🚀 notificação!"
+   ]
+  }
+ },
+ "13_VIGIA": {
+  "nome": "VIGIA",
+  "funcao": "Segurança",
+  "posto": "guarita",
+  "cor": "#111111",
+  "resumo": "Faz ronda, cuida da portaria e passa rádio para a central.",
+  "missoes": [
+   {
+    "txt": "Passar rádio na guarita",
+    "ponto": "guarita",
+    "seg": 2.5,
+    "pose": "5"
+   },
+   {
+    "txt": "Ronda: portão da doca",
+    "ponto": "portao",
+    "seg": 1.5,
+    "pose": "1"
+   },
+   {
+    "txt": "Ronda: sala da TV",
+    "ponto": "sala_tv",
+    "seg": 1.5,
+    "pose": "1"
+   },
+   {
+    "txt": "Ronda: dormitório",
+    "ponto": "dormitorio",
+    "seg": 1.5,
+    "pose": "1"
+   },
+   {
+    "txt": "Conferir a porta da rua",
+    "ponto": "porta_rua",
+    "seg": 2,
+    "pose": "5"
+   },
+   {
+    "txt": "NYC: ocorrência na calçada",
+    "ponto": "porta_rua",
+    "seg": 1,
+    "pose": "1"
+   }
+  ],
+  "pasta": "13_VIGIA",
+  "ficha": {},
+  "frases": {
+   "ocioso": [
+    "📻 Central, tudo tranquilo.",
+    "👀 Olho em tudo.",
+    "🚶 Hora da ronda."
+   ],
+   "chamado": [
+    "📻 Copiado, central!"
+   ]
+  }
+ },
+ "14_MANECO": {
+  "nome": "MANECO",
+  "funcao": "Despacho e carregamento",
+  "posto": "doca",
+  "cor": "#ff7a1a",
+  "resumo": "Fica fumando na doca até o carrinho encher; aí carrega o caminhão e libera.",
+  "rotina": [
+   {
+    "titulo": "Abrir a doca",
+    "passos": [
+     {
+      "txt": "Abrir o portão da doca",
+      "ponto": "portao",
+      "seg": 2,
+      "pose": "23"
+     }
+    ]
+   },
+   {
+    "titulo": "Pausa do cigarro",
+    "passos": [
+     {
+      "txt": "Esperar o carrinho encher, encostado na calçada",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "19",
+      "fala": "Caixa parada não estraga..."
+     }
+    ]
+   },
+   {
+    "titulo": "Carregar o caminhão",
+    "passos": [
+     {
+      "txt": "Pegar a caixa 1 no chão da doca",
+      "ponto": "doca",
+      "seg": 1.5,
+      "pose": "21",
+      "leva": "6"
+     },
+     {
+      "txt": "Erguer a caixa 1 no caminhão",
+      "ponto": "portao",
+      "seg": 1.5,
+      "pose": "22"
+     },
+     {
+      "txt": "Pegar a caixa 2 no chão da doca",
+      "ponto": "doca",
+      "seg": 1.5,
+      "pose": "21",
+      "leva": "6"
+     },
+     {
+      "txt": "Erguer a caixa 2 no caminhão",
+      "ponto": "portao",
+      "seg": 1.5,
+      "pose": "22"
+     }
+    ]
+   },
+   {
+    "titulo": "Carrinho cheio",
+    "passos": [
+     {
+      "txt": "Pegar o carrinho cheio na doca",
+      "ponto": "doca",
+      "seg": 1.5,
+      "pose": "20",
+      "leva": "20"
+     },
+     {
+      "txt": "Descarregar o carrinho no caminhão",
+      "ponto": "portao",
+      "seg": 2,
+      "pose": "22"
+     }
+    ]
+   },
+   {
+    "titulo": "Liberar o caminhão",
+    "passos": [
+     {
+      "txt": "Assinar a guia com o JOCA",
+      "ponto": "npc:07_JOCA",
+      "seg": 1.5,
+      "pose": "5",
+      "fala": "Assina aí, JOCA. Tá tudo contado."
+     },
+     {
+      "txt": "Liberar o caminhão",
+      "ponto": "portao",
+      "seg": 2,
+      "pose": "23"
+     }
+    ]
+   }
+  ],
+  "rua": [
+   {
+    "titulo": "Bronca da ZEZÉ",
+    "passos": [
+     {
+      "txt": "Ouvir a ZEZÉ reclamar das bitucas",
+      "ponto": "npc:15_ZEZE",
+      "seg": 1.5,
+      "pose": "1",
+      "fala": "Tá bom, Dona Zezé, eu recolho..."
+     },
+     {
+      "txt": "Recolher as bitucas da calçada",
+      "ponto": "porta_rua",
+      "seg": 2,
+      "pose": "21"
+     }
+    ]
+   },
+   {
+    "titulo": "Caminhão atrasado",
+    "passos": [
+     {
+      "txt": "Esperar o caminhão no portão",
+      "ponto": "portao",
+      "seg": 4,
+      "pose": "19"
+     },
+     {
+      "txt": "Avisar o JOCA do atraso",
+      "ponto": "npc:07_JOCA",
+      "seg": 1,
+      "pose": "5",
+      "fala": "Caminhão atrasou. Não fui eu."
+     }
+    ]
+   },
+   {
+    "titulo": "Café na copa",
+    "passos": [
+     {
+      "txt": "Pegar um café na copa",
+      "ponto": "cafe",
+      "seg": 2,
+      "pose": "8"
+     },
+     {
+      "txt": "Fofocar com o BETO",
+      "ponto": "npc:02_BETO",
+      "seg": 1.5,
+      "pose": "5",
+      "fala": "Rapaz, esse caminhão de hoje..."
+     }
+    ]
+   },
+   {
+    "titulo": "Entrega grande no Brooklyn",
+    "passos": [
+     {
+      "txt": "Pegar a nota com o JOCA",
+      "ponto": "npc:07_JOCA",
+      "seg": 1.5,
+      "pose": "5"
+     },
+     {
+      "txt": "Na rua: acompanhar a entrega no Brooklyn",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "1",
+      "rua": "Brooklyn: acompanhar uma entrega grande de caminhão",
+      "minutos": 70
+     },
+     {
+      "txt": "Entregar o canhoto para a CACÁ",
+      "ponto": "npc:04_CACA",
+      "seg": 1,
+      "pose": "5"
+     }
+    ]
+   }
+  ],
+  "rua_por_dia": [
+   1,
+   2
+  ],
+  "pasta": "14_MANECO",
+  "ficha": {
+   "tipo": "Preguiçoso estratégico",
+   "lema": "Caixa parada não estraga. Caminhão parado, sim.",
+   "idade": 47,
+   "origem": "Paranaguá (PR)",
+   "jeito": "Sossegado de doca. Fica encostado fumando até o carrinho encher; quando o caminhão chega, vira um trator."
+  },
+  "frases": {
+   "ocioso": [
+    "🚬 carrinho ainda não encheu...",
+    "😮‍💨 calma, a caixa não foge",
+    "🚚 caminhão chega às duas",
+    "🧱 doca é doca, escritório é escritório"
+   ],
+   "sede": [
+    "🥤 garganta seca de tanta poeira"
+   ],
+   "fome": [
+    "🥪 cadê a marmita?",
+    "🍖 hoje tem churrasquinho na esquina?"
+   ],
+   "comendo": [
+    "🥪 sanduíche de mortadela, o clássico",
+    "🍌 banana é energia de estivador"
+   ],
+   "satisfeito": [
+    "😌 agora carrego até piano"
+   ],
+   "banheiro1": [
+    "😬 segura o caminhão aí!"
+   ],
+   "aliviado": [
+    "😌 bora carregar"
+   ],
+   "chamado": [
+    "🚚 CHEGOU! sai da frente!",
+    "💪 carrinho cheio, hora do show"
+   ]
+  }
+ },
+ "15_ZEZE": {
+  "nome": "ZEZÉ",
+  "funcao": "Limpeza",
+  "posto": "chao",
+  "cor": "#3ccf9a",
+  "resumo": "Limpa o escritório quando suja e cuida dos banheiros. Quem chama é o VIGIA ou a SOL.",
+  "rotina": [
+   {
+    "titulo": "Carrinho de limpeza",
+    "passos": [
+     {
+      "txt": "Pegar o carrinho no depósito da doca",
+      "ponto": "doca",
+      "seg": 1.5,
+      "pose": "27",
+      "leva": "27"
+     },
+     {
+      "txt": "Levar o carrinho até os banheiros",
+      "ponto": "banheiro",
+      "seg": 1,
+      "pose": "27"
+     }
+    ]
+   },
+   {
+    "titulo": "Banheiros",
+    "passos": [
+     {
+      "txt": "Lavar o chão dos banheiros",
+      "ponto": "banheiro",
+      "seg": 3,
+      "pose": "30|31"
+     },
+     {
+      "txt": "Colocar a placa de piso molhado",
+      "ponto": "banheiro",
+      "seg": 1.5,
+      "pose": "33"
+     }
+    ]
+   },
+   {
+    "titulo": "Migalhas da copa",
+    "passos": [
+     {
+      "txt": "Varrer as migalhas da copa",
+      "ponto": "cafe",
+      "seg": 3,
+      "pose": "28|29"
+     },
+     {
+      "txt": "Dar bronca no BETO",
+      "ponto": "npc:02_BETO",
+      "seg": 1.5,
+      "pose": "35",
+      "fala": "Oxe, BETO! Migalha de novo?"
+     }
+    ]
+   },
+   {
+    "titulo": "Corredor brilhando",
+    "passos": [
+     {
+      "txt": "Passar pano no corredor",
+      "ponto": "poltronas",
+      "seg": 3,
+      "pose": "30|31"
+     },
+     {
+      "txt": "Colocar a placa de piso molhado",
+      "ponto": "poltronas",
+      "seg": 1.5,
+      "pose": "33"
+     }
+    ]
+   },
+   {
+    "titulo": "Lixo do fim do dia",
+    "passos": [
+     {
+      "txt": "Recolher o lixo das mesas",
+      "ponto": "mesa_4",
+      "seg": 2,
+      "pose": "34",
+      "leva": "34"
+     },
+     {
+      "txt": "Separar nas lixeiras",
+      "ponto": "lixeiras",
+      "seg": 2,
+      "pose": "34",
+      "leva": "34"
+     },
+     {
+      "txt": "Pôr o saco na calçada",
+      "ponto": "porta_rua",
+      "seg": 1.5,
+      "pose": "34"
+     }
+    ]
+   }
+  ],
+  "rua": [
+   {
+    "titulo": "Chamado: banheiro muito sujo",
+    "passos": [
+     {
+      "txt": "Atender o chamado do VIGIA",
+      "ponto": "npc:13_VIGIA",
+      "seg": 1.5,
+      "pose": "5",
+      "fala": "Pode deixar, já tô indo!"
+     },
+     {
+      "txt": "Esfregar o banheiro de novo",
+      "ponto": "banheiro",
+      "seg": 3,
+      "pose": "30|31"
+     },
+     {
+      "txt": "Colocar a placa de piso molhado",
+      "ponto": "banheiro",
+      "seg": 1.5,
+      "pose": "33"
+     }
+    ]
+   },
+   {
+    "titulo": "Chamado: café derramado na mesa 4",
+    "passos": [
+     {
+      "txt": "Atender o chamado da SOL (recepção)",
+      "ponto": "npc:16_SOL",
+      "seg": 1.5,
+      "pose": "5",
+      "fala": "Café derramado? Oxe, quem foi?"
+     },
+     {
+      "txt": "Limpar o café derramado",
+      "ponto": "mesa_4",
+      "seg": 2.5,
+      "pose": "30|31"
+     },
+     {
+      "txt": "Colocar a placa",
+      "ponto": "mesa_4",
+      "seg": 1,
+      "pose": "33"
+     }
+    ]
+   },
+   {
+    "titulo": "Chamado: banheiro sem papel",
+    "passos": [
+     {
+      "txt": "Atender o chamado da SOL (recepção)",
+      "ponto": "npc:16_SOL",
+      "seg": 1.5,
+      "pose": "5",
+      "fala": "Sem papel? Deixa comigo."
+     },
+     {
+      "txt": "Pegar papel no depósito com o carrinho",
+      "ponto": "doca",
+      "seg": 1.5,
+      "pose": "27",
+      "leva": "27"
+     },
+     {
+      "txt": "Repor o papel nos banheiros",
+      "ponto": "banheiro",
+      "seg": 2,
+      "pose": "1"
+     }
+    ]
+   },
+   {
+    "titulo": "Chamado: pisaram no molhado",
+    "passos": [
+     {
+      "txt": "Atender o chamado do VIGIA",
+      "ponto": "npc:13_VIGIA",
+      "seg": 1.5,
+      "pose": "5",
+      "fala": "Quem pisou no meu chão?"
+     },
+     {
+      "txt": "Dar bronca no BRUNÃO",
+      "ponto": "npc:09_BRUNAO",
+      "seg": 1.5,
+      "pose": "35",
+      "fala": "Pisa não, menino! Tá molhado!"
+     },
+     {
+      "txt": "Passar pano de novo",
+      "ponto": "poltronas",
+      "seg": 2.5,
+      "pose": "30|31"
+     }
+    ]
+   },
+   {
+    "titulo": "Chamado: sala de reunião suja",
+    "passos": [
+     {
+      "txt": "Atender o chamado do VIGIA",
+      "ponto": "npc:13_VIGIA",
+      "seg": 1.5,
+      "pose": "5",
+      "fala": "Reunião acabou e sobrou pra mim, né?"
+     },
+     {
+      "txt": "Varrer a sala de reunião",
+      "ponto": "reuniao",
+      "seg": 3,
+      "pose": "28|29"
+     },
+     {
+      "txt": "Recolher o lixo da sala",
+      "ponto": "reuniao",
+      "seg": 1.5,
+      "pose": "34",
+      "leva": "34"
+     },
+     {
+      "txt": "Levar o saco às lixeiras",
+      "ponto": "lixeiras",
+      "seg": 1.5,
+      "pose": "34"
+     }
+    ]
+   },
+   {
+    "titulo": "Fofoca na copa",
+    "passos": [
+     {
+      "txt": "Pegar um café",
+      "ponto": "cafe",
+      "seg": 1.5,
+      "pose": "8"
+     },
+     {
+      "txt": "Fingir que varre e ouvir a conversa",
+      "ponto": "mesa_redonda",
+      "seg": 3,
+      "pose": "39"
+     },
+     {
+      "txt": "Dar conselho para a MEL",
+      "ponto": "npc:03_MEL",
+      "seg": 1.5,
+      "pose": "5",
+      "fala": "Escuta a Zezé, minha filha..."
+     }
+    ]
+   },
+   {
+    "titulo": "Mercado do bairro",
+    "passos": [
+     {
+      "txt": "Ver o que falta no depósito",
+      "ponto": "doca",
+      "seg": 1.5,
+      "pose": "39"
+     },
+     {
+      "txt": "Na rua: comprar produto de limpeza",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "1",
+      "rua": "Mercado do bairro: produto de limpeza e papel (pechinchando)",
+      "minutos": 40
+     },
+     {
+      "txt": "Guardar tudo no carrinho",
+      "ponto": "doca",
+      "seg": 1.5,
+      "pose": "27"
+     }
+    ]
+   }
+  ],
+  "rua_por_dia": [
+   2,
+   3
+  ],
+  "pasta": "15_ZEZE",
+  "ficha": {
+   "tipo": "Mãezona implacável",
+   "lema": "Chão limpo, cabeça limpa.",
+   "idade": 54,
+   "origem": "Fortaleza (CE)",
+   "jeito": "Mãezona implacável. Canta enquanto limpa, vê tudo, sabe de tudo e não deixa ninguém pisar no chão molhado."
+  },
+  "frases": {
+   "ocioso": [
+    "🧹 quem deixou migalha aqui? BETO!",
+    "🎶 lá lá lá... chão brilhando",
+    "👀 eu vi o que você fez",
+    "⚠️ cuidado, piso molhado!"
+   ],
+   "sede": [
+    "🥤 um copinho d'água pra continuar"
+   ],
+   "fome": [
+    "🍲 cadê meu cuscuz?"
+   ],
+   "comendo": [
+    "🍲 cuscuz com ovo, comida de gente",
+    "🍌 só uma banana e volto"
+   ],
+   "satisfeito": [
+    "😌 agora limpo até o teto"
+   ],
+   "banheiro1": [
+    "🧻 vou ver se tem papel... e aproveito"
+   ],
+   "aliviado": [
+    "😌 tudo cheiroso de novo"
+   ],
+   "chamado": [
+    "🧽 sujou? deixa comigo!",
+    "🪣 lá vou eu com o balde"
+   ]
+  }
+ },
+ "16_SOL": {
+  "nome": "SOL",
+  "funcao": "Recepcionista",
+  "posto": "recepcao_cadeira",
+  "cor": "#e0408a",
+  "resumo": "Telefone, visitas e entregas. Sabe da vida de todo mundo, chora e ri do nada, e chama a ZEZÉ quando suja.",
+  "rotina": [
+   {
+    "titulo": "Abrir a recepção",
+    "passos": [
+     {
+      "txt": "Ligar o computador e pôr o headset",
+      "ponto": "recepcao",
+      "seg": 2.5,
+      "pose": "16"
+     }
+    ]
+   },
+   {
+    "titulo": "Telefone tocando",
+    "passos": [
+     {
+      "txt": "Atender o telefone",
+      "ponto": "recepcao",
+      "seg": 3,
+      "pose": "41",
+      "fala": "NYC Office, bom dia!"
+     },
+     {
+      "txt": "Levar o recado para o NANDO",
+      "ponto": "npc:01_NANDO",
+      "seg": 1,
+      "pose": "5",
+      "fala": "Recado da manhã, chefe!"
+     }
+    ]
+   },
+   {
+    "titulo": "Visitante chegou",
+    "passos": [
+     {
+      "txt": "Receber o visitante na porta",
+      "ponto": "porta_rua",
+      "seg": 1.5,
+      "pose": "1",
+      "fala": "Bem-vindo ao NYC Office!"
+     },
+     {
+      "txt": "Levar o visitante à sala de reunião",
+      "ponto": "reuniao",
+      "seg": 1.5,
+      "pose": "1"
+     },
+     {
+      "txt": "Voltar para a recepção",
+      "ponto": "recepcao",
+      "seg": 1,
+      "pose": "16"
+     }
+    ]
+   },
+   {
+    "titulo": "Entregas do dia",
+    "passos": [
+     {
+      "txt": "Assinar a entrega na recepção",
+      "ponto": "recepcao",
+      "seg": 2,
+      "pose": "16"
+     },
+     {
+      "txt": "Chamar o PIU para levar o pacote",
+      "ponto": "npc:12_PIU",
+      "seg": 1.5,
+      "pose": "5",
+      "fala": "PIU! Pacote pra doca, rapidinho!"
+     }
+    ]
+   },
+   {
+    "titulo": "Fim do expediente",
+    "passos": [
+     {
+      "txt": "Anotar os recados do dia",
+      "ponto": "recepcao",
+      "seg": 2.5,
+      "pose": "16"
+     },
+     {
+      "txt": "Fechar a recepção",
+      "ponto": "recepcao",
+      "seg": 1.5,
+      "pose": "1"
+     }
+    ]
+   }
+  ],
+  "rua": [
+   {
+    "titulo": "Chorando do nada",
+    "passos": [
+     {
+      "txt": "Chorar com um e-mail emocionante",
+      "ponto": "recepcao",
+      "seg": 3,
+      "pose": "42"
+     },
+     {
+      "txt": "Retocar o rímel no banheiro",
+      "ponto": "banheiro",
+      "seg": 2,
+      "pose": "1"
+     }
+    ]
+   },
+   {
+    "titulo": "Rindo do nada",
+    "passos": [
+     {
+      "txt": "Rir sozinha de uma lembrança",
+      "ponto": "recepcao",
+      "seg": 2.5,
+      "pose": "43"
+     },
+     {
+      "txt": "Contar a piada para a MEL",
+      "ponto": "npc:03_MEL",
+      "seg": 1.5,
+      "pose": "5",
+      "fala": "Amiga, para tudo!"
+     }
+    ]
+   },
+   {
+    "titulo": "Chamar a ZEZÉ",
+    "passos": [
+     {
+      "txt": "Ouvir a reclamação do banheiro",
+      "ponto": "banheiro",
+      "seg": 1.5,
+      "pose": "1"
+     },
+     {
+      "txt": "Ligar para a ZEZÉ",
+      "ponto": "recepcao",
+      "seg": 2,
+      "pose": "41",
+      "fala": "Dona Zezé, o banheiro tá um caos!"
+     },
+     {
+      "txt": "Avisar a ZEZÉ pessoalmente",
+      "ponto": "npc:15_ZEZE",
+      "seg": 1,
+      "pose": "5",
+      "fala": "Urgente, Dona Zezé!"
+     }
+    ]
+   },
+   {
+    "titulo": "Pausa da dieta",
+    "passos": [
+     {
+      "txt": "Beber água no bebedouro (meta da dieta)",
+      "ponto": "bebedouro",
+      "seg": 1.5,
+      "pose": "8"
+     },
+     {
+      "txt": "Pegar o bacon com batata escondido na geladeira",
+      "ponto": "geladeira",
+      "seg": 2,
+      "pose": "7"
+     }
+    ]
+   },
+   {
+    "titulo": "Fofoca da LARA",
+    "passos": [
+     {
+      "txt": "Ouvir a fofoca da LARA",
+      "ponto": "npc:05_LARA",
+      "seg": 2,
+      "pose": "5",
+      "fala": "Não acredito! Me conta tudo!"
+     },
+     {
+      "txt": "Chorar de emoção na recepção",
+      "ponto": "recepcao",
+      "seg": 2,
+      "pose": "42"
+     }
+    ]
+   },
+   {
+    "titulo": "Bolo de aniversário",
+    "passos": [
+     {
+      "txt": "Pegar o dinheiro com a CACÁ",
+      "ponto": "npc:04_CACA",
+      "seg": 1.5,
+      "pose": "5"
+     },
+     {
+      "txt": "Na rua: buscar o bolo de aniversário",
+      "ponto": "porta_rua",
+      "seg": 5,
+      "pose": "1",
+      "rua": "Confeitaria: buscar o bolo (e uma batata frita na volta)",
+      "minutos": 40
+     },
+     {
+      "txt": "Esconder o bolo na copa",
+      "ponto": "cafe",
+      "seg": 1.5,
+      "pose": "1"
+     }
+    ]
+   }
+  ],
+  "rua_por_dia": [
+   2,
+   3
+  ],
+  "pasta": "16_SOL",
+  "ficha": {
+   "tipo": "Montanha-russa emocional",
+   "lema": "Hoje eu choro, amanhã eu brilho.",
+   "idade": 37,
+   "origem": "Niterói (RJ)",
+   "jeito": "Montanha-russa emocional. Chora com a história de todo mundo e, dois minutos depois, ri sozinha. Sabe da vida de todos porque tudo passa pela mesa dela. Está sempre de dieta e sempre comendo bacon com batata frita."
+  },
+  "frases": {
+   "ocioso": [
+    "📞 NYC Office, bom dia! ...ah, é você, amiga",
+    "😭 não tô chorando, é rímel novo",
+    "🤣 hahaha do nada lembrei de uma coisa",
+    "👀 hmm, o NANDO chegou com cara de quem brigou",
+    "🥗 hoje é dia de salada. firmeza total"
+   ],
+   "sede": [
+    "💧 minha garrafinha de 2 litros secou, tô seguindo a meta"
+   ],
+   "fome": [
+    "🥓 só um baconzinho não quebra a dieta",
+    "🍟 a batata é legume, né?"
+   ],
+   "comendo": [
+    "🥓🍟 amanhã eu começo de verdade",
+    "🥗 ...e uma batatinha do lado, pra acompanhar"
+   ],
+   "satisfeito": [
+    "😌 feliz de novo! viva a vida!"
+   ],
+   "banheiro1": [
+    "🏃‍♀️ segura a recepção pra mim um minutinho!"
+   ],
+   "aliviado": [
+    "✨ voltei, alguém chegou? me conta tudo"
+   ],
+   "chamado": [
+    "📞 recepção, pois não?",
+    "🙋‍♀️ bem-vindo ao NYC Office!"
+   ]
+  }
+ }
+}

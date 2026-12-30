@@ -1,0 +1,77 @@
+# Build automático do NYC Office.
+# A cada push na branch main: gera a versão de Windows e de Mac e publica em Releases
+# junto com o nyc_office.pck, que é o que o botão "Verificar atualização" do jogo baixa.
+# Pressupõe que a raiz do repositório é a pasta do projeto Godot (onde está o project.godot).
+name: Build Windows e Mac
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  GODOT_VERSAO: "4.8"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Baixar Godot e os modelos de exportação
+        run: |
+          base="https://github.com/godotengine/godot-builds/releases/download/${GODOT_VERSAO}-stable"
+          curl -sSL -o godot.zip "$base/Godot_v${GODOT_VERSAO}-stable_linux.x86_64.zip"
+          curl -sSL -o modelos.tpz "$base/Godot_v${GODOT_VERSAO}-stable_export_templates.tpz"
+          unzip -q godot.zip && mv Godot_v${GODOT_VERSAO}-stable_linux.x86_64 godot && chmod +x godot
+          destino="$HOME/.local/share/godot/export_templates/${GODOT_VERSAO}.stable"
+          mkdir -p "$destino" && unzip -q modelos.tpz -d /tmp/modelos && mv /tmp/modelos/templates/* "$destino/"
+          rm godot.zip modelos.tpz
+
+      - name: Numerar a versão
+        id: versao
+        run: |
+          base=$(python3 -c "import json; print(json.load(open('data/versao.json'))['versao'].rsplit('.',1)[0])")
+          v="$base.${{ github.run_number }}"
+          python3 - "$v" "${{ github.repository }}" <<'PY'
+          import json, sys, re
+          v, repo = sys.argv[1], sys.argv[2]
+          d = json.load(open('data/versao.json'))
+          d['versao'] = v
+          if not d.get('repositorio'):
+              d['repositorio'] = repo
+          json.dump(d, open('data/versao.json', 'w'), ensure_ascii=False, indent='\t')
+          p = open('export_presets.cfg').read()
+          p = re.sub(r'application/(short_version|version|file_version|product_version)="[^"]*"', lambda m: f'application/{m.group(1)}="{v}"', p)
+          open('export_presets.cfg', 'w').write(p)
+          PY
+          echo "v=$v" >> "$GITHUB_OUTPUT"
+
+      - name: Importar o projeto
+        run: ./godot --headless --path . --import || true
+
+      - name: Testes
+        run: |
+          ./godot --headless --path . -s res://tests/teste_camera_controle.gd
+
+      - name: Exportar
+        run: |
+          mkdir -p build/windows build/mac
+          ./godot --headless --path . --export-release "Windows" build/windows/NYC_Office.exe
+          ./godot --headless --path . --export-release "macOS" build/mac/NYC_Office.zip
+          ./godot --headless --path . --export-pack "Windows" build/nyc_office.pck
+          (cd build/windows && zip -q -r ../NYC_Office_Windows.zip .)
+          cp build/mac/NYC_Office.zip build/NYC_Office_Mac.zip
+          ls -la build
+
+      - name: Publicar a versão
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v${{ steps.versao.outputs.v }}" \
+            build/NYC_Office_Windows.zip build/NYC_Office_Mac.zip build/nyc_office.pck \
+            --title "NYC Office ${{ steps.versao.outputs.v }}" \
+            --notes "Versão automática a partir do commit ${{ github.sha }}. Quem já tem o jogo atualiza pelo botão Verificar atualização, no menu."
